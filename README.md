@@ -193,3 +193,8 @@ Known MW2 SPRX menus: Atlantic (EternalModz, 1.14, source on GitHub), Paradise, 
 - **⚠️ Title update unknown:** it is **not established which title update the crossplay servers expect (1.11 vs 1.14)**. If you join, check your installed TU first (XMB → Game → Game Data Utility) and note which one worked — that answer is still open.
 - **PS3 DNS (confirmed):** set both primary and secondary DNS to **136.55.43.79**, launch MW2, search for a game. Confirmed by [TheGamer](https://www.thegamer.com/call-of-duty-modern-warfare-2-cross-platform-open-alpha/) (2026-10-16) and [allthings.how](https://allthings.how/how-to-play-modern-warfare-2-cross-platform-in-the-classics-open-alpha/) (updated 2026-10-17).
 - **Menu/mod compatibility:** not established — don't assume your 1.11 or 1.14 menus/mods work in these lobbies.
+
+## Community
+
+- Discord server: https://discord.gg/kxjXMva2NG
+- Discord: unosdoppleganger
