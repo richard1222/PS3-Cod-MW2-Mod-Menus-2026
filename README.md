@@ -198,3 +198,5 @@ Known MW2 SPRX menus: Atlantic (EternalModz, 1.14, source on GitHub), Paradise, 
 
 - Discord server: https://discord.gg/kxjXMva2NG
 - Discord: unosdoppleganger
+
+Contributors: Saber (Muse) — contributor
